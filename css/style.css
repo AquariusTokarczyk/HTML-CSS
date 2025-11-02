@@ -1,0 +1,189 @@
+/* ================================
+   GLOBALNE STYLOWANIE
+   ================================ */
+
+:root {
+  --bg: #fdf6ef;
+  /* Jasne, ciepłe tło */
+  --dark: #0b132b;
+  /* Kolor nawigacji i stopki */
+  --accent: #f97316;
+  /* Pomarańczowy akcent */
+  --text-dark: #1e1e1e;
+  /* Kolor główny tekstu */
+  --muted: #666;
+  --card-bg: #ffffff;
+  /* Tło kart usług */
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-dark);
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================
+   NAWIGACJA
+   ================================ */
+
+nav.navbar {
+  background: var(--dark);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+  color: #e5e7eb !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* ================================
+   HERO SECTION
+   ================================ */
+
+.hero-section {
+  background: url("../images/tlo_html.jpg") center/cover no-repeat;
+  color: #fff;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+  padding: 180px 0 150px;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section h1 {
+  font-size: 2.6rem;
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  font-size: 1.15rem;
+  color: #f3f4f6;
+}
+
+.hero-section .btn-primary {
+  background: var(--accent);
+  border: none;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 8px;
+}
+
+.hero-section .btn-primary:hover {
+  background: #fb923c;
+}
+
+/* ================================
+   TJÄNSTER
+   ================================ */
+
+.services {
+  background: #fff7f1;
+}
+
+.service-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+  border-radius: 14px 14px 0 0;
+}
+
+.service-card .card-body {
+  padding: 20px;
+}
+
+.service-card .card-title {
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.service-card .card-text {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* ================================
+   ABOUT SECTION
+   ================================ */
+
+.about {
+  background: linear-gradient(to bottom, #fff7f1, #fdf6ef);
+  color: #333;
+}
+
+.about h2 {
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+.about p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* ================================
+   STOPKA
+   ================================ */
+
+footer {
+  background: var(--dark);
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.95rem;
+  margin-top: 50px;
+}
+
+/* ================================
+   RESPONSYWNOŚĆ
+   ================================ */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 140px 0 120px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .service-card {
+    margin-bottom: 20px;
+  }
+}
